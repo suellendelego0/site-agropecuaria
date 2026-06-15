@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroSuporte - Correção de Solo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌱 AgroSuporte</h1>
+        <p>Calculadora Prática de Calagem para Produtores Rurais</p>
+    </header>
+
+    <main>
+        <section class="painel">
+            <h2>Dados da Análise de Solo</h2>
+            <p class="instrucao">Insira os valores obtidos no laudo do laboratório:</p>
+
+            <form id="formAgro">
+                <div class="grupo-input">
+                    <label for="v1">Saturação por Bases Atual (V1 %):</label>
+                    <input type="number" id="v1" min="0" max="100" placeholder="Ex: 40" required>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="v2">Saturação por Bases Desejada (V2 %):</label>
+                    <input type="number" id="v2" min="0" max="100" placeholder="Ex: 70 (conforme a cultura)" required>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="ctc">CTC total (T) do solo (cmolc/dm³):</label>
+                    <input type="number" id="ctc" step="0.1" placeholder="Ex: 8.5" required>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="prnt">PRNT do Calcário (%):</label>
+                    <input type="number" id="prnt" min="1" max="150" placeholder="Ex: 80" required>
+                </div>
+
+                <button type="submit" id="btnCalcular">Calcular Necessidade</button>
+            </form>
+        </section>
+
+        <section id="resultado" class="painel resultado oculto">
+            <h2>📋 Recomendação Técnica</h2>
+            <div class="card-resultado">
+                <p>Necessidade de Calcário (NC):</p>
+                <span id="valorResultado">0.00</span>
+                <p class="unidade">Toneladas por Hectare (t/ha)</p>
+            </div>
+            <div class="dicas">
+                <h3>💡 Recomendações de Aplicação:</h3>
+                <ul>
+                    <li>Incorpore o calcário na profundidade de 0 a 20 cm.</li>
+                    <li>Aplique de 60 a 90 dias antes do plantio ou da adubação.</li>
+                    <li>Distribua uniformemente para evitar superdosagem em reboleiras.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AgroSuporte Tecnológico. Auxiliando o manejo sustentável do campo.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
